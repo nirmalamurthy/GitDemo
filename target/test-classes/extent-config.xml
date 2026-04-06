@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <theme>standard</theme>
+  <chartVisibilityOnOpen>true</chartVisibilityOnOpen>
+  <protocol>http</protocol>
+  <documentTitle>Automation Execution Report</documentTitle>
+  <reportName>Cucumber Automation Results</reportName>
+  <encoding>UTF-8</encoding>
+</configuration>
